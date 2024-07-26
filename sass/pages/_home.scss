@@ -133,7 +133,7 @@
       color: $themeFontColor;
       font-weight: 600;
       font-size: 2.8rem;
-      margin-bottom: 3rem;
+      margin: 3rem 0;
       @include respond(phone) {
         font-size: 2.4rem;
       }
@@ -143,7 +143,6 @@
       color: $themeFontColor;
       max-width: 60rem;
       line-height: 1.7;
-      margin-bottom: 1rem;
       &--hl {
         font-weight: 600;
         margin: 0 3px;
