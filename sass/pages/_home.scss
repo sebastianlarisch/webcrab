@@ -152,6 +152,27 @@
       }
     }
   }
+
+  &__award {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    background: rgba(153, 153, 153, 0.2);
+    padding: 2rem;
+    border-radius: $commonBorderRadius;
+
+    &-image {
+      width: 80px;
+      height: auto;
+    }
+    &-title {
+      color: $themeFontColor;
+      font-size: 2rem;
+      margin: 0 0 0.5rem 0;
+    }
+    &-content {
+    }
+  }
 }
 
 .skills {
